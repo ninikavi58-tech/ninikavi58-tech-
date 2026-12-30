@@ -5,14 +5,18 @@
 
 I'm a creative marketing professional interested in building brands, creating digital experiences, and developing practical solutions through technology.
 
-My interests include:
 
-- 📱 Digital Marketing & Social Media Strategy
-- 🎨 Branding, Content Creation & Visual Design
+## Areas of Interest & Expertise
+
+- 📱 Digital Marketing & Social Media Management
+- 🎯 Content Strategy & Campaign Planning
+- 🎨 Brand Development & Visual Content Creation
 - 🌐 Website & E-commerce Development
-- 💡 SaaS Product Development
-- 🔍 SEO & Search Engine Optimisation
-- 🤖 AI-assisted Development
+- 💡 AI-Assisted Digital Product Development
+- 🔍 SEO & Search Engine Optimisation (Currently Learning)
+- 📧 Email Marketing 
+- 📊 Google Ads & Paid Advertising Fundamentals
+- 🎵 TikTok Marketing & Advertising Fundamentals 
 
 ### Featured Projects
 
